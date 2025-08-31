@@ -1,0 +1,12 @@
+<div>
+    <p>Add New Task</p>
+
+<form #taskForm = "ngForm">
+    <input type="text" name="title" placeholder="Enter task title" [(ngModel)]="task.title" required>
+    <br><br>
+    <textarea name="description" placeholder="Enter description" [(ngModel)]="task.description"></textarea>
+    <br><br>
+    <button type="submit">Submit</button>
+    <button type="button" (click)="formCancel">Cancel</button>
+</form>
+</div>

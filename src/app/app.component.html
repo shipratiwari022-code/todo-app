@@ -1,0 +1,25 @@
+<div>
+  <p class = "heading">Here is the todo list for the day</p>
+   
+  <div class="button-container">
+    <button class="custom-button" (click)="showform = true">
+      <div class="add-icon">+</div>
+      <span>Add Task</span>
+    </button>
+
+    <button class="custom-button">
+      <img src="assets/Delete.jpg" alt="Delete" class="delete-icon">
+      <span>Delete Task</span>
+    </button>
+  </div>
+
+  <div class="model-overlay" *ngIf="showform">
+    <div class="modal-content">
+      <app-task-form
+      (taskAdded)="onTaskAdded($event)"
+      (formClose)="showform = false"
+      >
+      </app-task-form>
+    </div>
+  </div>
+</div>
